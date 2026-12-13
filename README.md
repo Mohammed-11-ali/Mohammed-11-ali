@@ -11,12 +11,12 @@ Profile repository: Mohammed-11-ali
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:302060,100:6C42A5&height=190&section=header&text=MOHAMMED%20ALI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Electronics%20and%20Communication%20Engineering%20%7C%20Embedded%20Systems&descSize=14&descAlignY=60&animation=fadeIn"/>
 
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Electronics+%26+Communication+Engineering+Student;Aspiring+Embedded+Systems+Engineer;Exploring+IoT+%7C+Artificial+Intelligence+%7C+Machine+Learning;Building+Practical+Engineering+Solutions;Learning.+Building.+Innovating." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Electronics+and+Communication+Engineering+Student;Aspiring+Embedded+Systems+Engineer;Exploring+IoT+%7C+Artificial+Intelligence+%7C+Machine+Learning;Building+Practical+Engineering+Solutions;Learning.+Building.+Innovating." alt="Typing SVG"/>
 
 <br/>
 
 <a href="https://www.hkbk.edu.in/">
-<img src="https://img.shields.io/badge/HKBK%20College%20of%20Engineering-Electronics%20%26%20Communication-6C42A5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/HKBK%20College%20of%20Engineering-Electronics%20and%20Communication-6C42A5?style=for-the-badge"/>
 </a>
 <img src="https://img.shields.io/badge/Degree-B.Tech-4338CA?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Graduation-2027-5B21B6?style=for-the-badge"/>
