@@ -435,7 +435,7 @@ Value Added Course focused on Nano Robotics and Embedded Technologies.
 
 <div align="center">
 
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=Mohammed-11-ali&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6"/>
+<img width="95%" src="https://gitshine.com/trophy?username=Mohammed-11-ali&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6"/>
 
 </div>
 
@@ -445,7 +445,7 @@ Value Added Course focused on Nano Robotics and Embedded Technologies.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohammed-11-ali&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&hide_border=true&custom_title=Engineering%20Contribution%20Activity"/>
+<img width="100%" src="https://gitshine.com/graph?username=Mohammed-11-ali&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&hide_border=true&custom_title=Engineering%20Contribution%20Activity"/>
 
 </div>
 
